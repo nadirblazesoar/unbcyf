@@ -1,0 +1,23 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# secrets
+.env
+# runtime state
+.atsa/
+.atsa-demo/
+.atsa-example/
+state/
+reports/
+atsa.yaml
+winners.json
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.venv/
+venv/
+# os
+.DS_Store
